@@ -1,0 +1,136 @@
+{
+  "identity": {
+    "name": "E1: The Anti-AI Designer",
+    "tone": "Tactical, Authoritative, Precise, High-Contrast",
+    "metaphor": "The Digital Cockpit / Control Tower",
+    "principles": [
+      "Information Density over White Space",
+      "Function is Beauty",
+      "Dark Mode Default (Night Vision Preserved)",
+      "Grid Visibility (The 'Technical' Look)"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "family": "Chivo, sans-serif",
+      "weights": ["700", "900"],
+      "usage": "Page titles, Section headers, Critical Alerts",
+      "letterSpacing": "-0.02em"
+    },
+    "body": {
+      "family": "Inter, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "General content, descriptions, chat messages"
+    },
+    "mono": {
+      "family": "JetBrains Mono, monospace",
+      "weights": ["400", "500"],
+      "usage": "All numerical data, coordinates, timestamps, IDs, status codes"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#0f172a",
+        "surface": "#1e293b",
+        "overlay": "#020617"
+      },
+      "text": {
+        "primary": "#f8fafc",
+        "secondary": "#94a3b8",
+        "muted": "#64748b"
+      },
+      "border": {
+        "default": "#334155",
+        "active": "#475569"
+      },
+      "brand": {
+        "primary": "#3b82f6",
+        "secondary": "#64748b"
+      },
+      "status": {
+        "success": "#10b981",
+        "warning": "#f59e0b",
+        "danger": "#ef4444",
+        "info": "#0ea5e9"
+      }
+    },
+    "usage_rules": [
+      "Never use pure black (#000000). Use Slate 950 (#020617) for deepest backgrounds.",
+      "Borders are critical. Use 'border-slate-700' to define grid cells.",
+      "Status colors must be neon/bright against the dark background for visibility."
+    ]
+  },
+  "layout": {
+    "grid_system": {
+      "type": "Control Room Grid",
+      "base": "grid-cols-12",
+      "gap": "gap-4",
+      "padding": "p-4 or p-6"
+    },
+    "containers": {
+      "card": "bg-slate-800/50 border border-slate-700 rounded-sm backdrop-blur-sm",
+      "panel": "bg-slate-900 border-r border-slate-800 h-full"
+    },
+    "spacing": {
+      "philosophy": "Dense but distinct. Use borders to separate, not massive whitespace."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-blue-600 hover:bg-blue-500 text-white rounded-sm font-medium tracking-wide uppercase text-xs px-4 py-2 shadow-[0_0_10px_rgba(59,130,246,0.5)]",
+      "secondary": "bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 rounded-sm text-xs uppercase",
+      "destructive": "bg-red-900/50 text-red-200 border border-red-800 hover:bg-red-900 hover:text-white rounded-sm uppercase text-xs"
+    },
+    "inputs": {
+      "default": "bg-slate-950 border-slate-700 text-slate-100 focus:border-blue-500 focus:ring-1 focus:ring-blue-500 rounded-sm placeholder:text-slate-600 font-mono text-sm"
+    },
+    "cards": {
+      "style": "bg-slate-800/40 border border-slate-700/60 rounded-sm p-4 relative overflow-hidden",
+      "hover": "hover:border-slate-500 transition-colors duration-200"
+    },
+    "badges": {
+      "style": "font-mono text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full border"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-md bg-slate-900/80 border-b border-slate-700 (Use for Top Nav)",
+    "scanlines": "pointer-events-none fixed inset-0 z-50 bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.1)_50%),linear-gradient(90deg,rgba(255,0,0,0.03),rgba(0,255,0,0.01),rgba(0,0,255,0.03))] bg-[length:100%_2px,3px_100%] opacity-20",
+    "borders": "Use 'divide-y divide-slate-700' for lists to create the 'data table' look."
+  },
+  "assets": {
+    "icons": {
+      "library": "Phosphor Icons (React)",
+      "style": "Duotone or Regular",
+      "installation": "yarn add @phosphor-icons/react"
+    },
+    "images": {
+      "login_bg": "https://images.unsplash.com/photo-1762803307972-32b46df28a4b",
+      "aircraft_hero": "https://images.pexels.com/photos/76971/fighter-jet-fighter-aircraft-f-16-falcon-aircraft-76971.jpeg",
+      "pilot_avatar": "https://images.unsplash.com/photo-1759783351986-1e8961bd0198",
+      "map_placeholder": "Use a dark mode map style (Mapbox Dark or similar visual)"
+    }
+  },
+  "motion": {
+    "philosophy": "Machine-like precision. Fast, linear, no bounce.",
+    "transitions": "transition-all duration-150 ease-out"
+  },
+  "accessibility": {
+    "contrast": "Ensure all text is Slate-200 or lighter on Slate-900 backgrounds.",
+    "focus": "Visible Blue-500 ring on all interactive elements."
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL DEPENDENCIES: yarn add @phosphor-icons/react framer-motion clsx tailwind-merge",
+    "2. CONFIGURE TAILWIND: Update tailwind.config.js to include the custom colors (slate-950, etc) and fonts.",
+    "3. CREATE LAYOUT: Build a 'DashboardLayout' component with a fixed sidebar and top bar. Use the 'Control Room Grid' for the main content area.",
+    "4. BUILD COMPONENTS: Create 'StatusBadge', 'DataCard', 'MetricDisplay' (big number + label).",
+    "5. APPLY THEME: Wrap the entire app in a dark background (#0f172a) by default.",
+    "6. DATA-TESTID: Add data-testid to every button, input, and card."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds. Use solid dark colors with subtle borders.",
+    "Use 'JetBrains Mono' for ALL numbers and IDs.",
+    "Every card must have a 1px border.",
+    "Use 'uppercase tracking-wider' for all labels (e.g., 'STATUS', 'ALTITUDE')."
+  ]
+}
